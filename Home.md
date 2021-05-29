@@ -8,7 +8,7 @@ Goal: Universal Turing Machine that takes in some format input for the source co
   * Alphabet (array of characters)
   * States (array of strings)
   * Start state (string)
-  * Transition function (2D array, states and alphabet symbols); output is state, direction, letter
+  * Transition function: dictionary of tuples of all non-sink transitions.
   * Accepting state (string)
   * Rejecting state (string)
 * Input: string
@@ -57,6 +57,7 @@ Helpers:
 Have to setup some wrapper that parses command line arguments and does the right stuff.
 
 ## Future Goals
+* GUI for input as well as output
 * Add some more customization
   - Multiple tapes
   - Multiple heads
