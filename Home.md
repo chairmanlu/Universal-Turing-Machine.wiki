@@ -17,6 +17,8 @@ Goal: Universal Turing Machine that takes in some format input for the source co
 Still have to decide between GUI and command line. Probably have a GUI for the visual simulation option (reach goal). 
 
 ## Implementation Components
+
+### Parsing and validating
 * Parse the raw JSON
 * Convert the machine into our data structure for a machine and validate 
 * Validate the input (check that the input only contains symbols from the alphabet)
@@ -37,6 +39,8 @@ Still have to decide between GUI and command line. Probably have a GUI for the v
 
 ### Turing Machine Engine (what does UTM do on each step):
 * Overall function to process one step
+* Loading processed input
+* Reset TM and load new input
 
 Helpers:
 * Write functions for:
@@ -58,3 +62,4 @@ Have to setup some wrapper that parses command line arguments and does the right
   - Multiple heads
   - Multiple accept states
   - Multiple reject states
+* Edit tape in the middle of the run
