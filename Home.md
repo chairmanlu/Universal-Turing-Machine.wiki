@@ -53,6 +53,7 @@ Helpers:
 ### Command Line Arguments
 * Timeout
 * Granularity of simulation -- how many steps are you going to show at a time? (flag for if you're actually doing this or not)
+* Manage new inputs between runs of the same TM
 
 Have to setup some wrapper that parses command line arguments and does the right stuff.
 
